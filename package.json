@@ -1,0 +1,17 @@
+{
+  "name": "standarisasi-coding",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:coverage": "npm test -- --coverage",
+    "coverage:check": "node check-coverage.js",
+    "lint": "eslint .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "eslint": "8.57.1",
+    "prettier": "3.5.3"
+  }
+}
